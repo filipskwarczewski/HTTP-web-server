@@ -3,7 +3,7 @@
         "ip": "127.0.0.1",
         "port": 8080
     },
-    "root_directory": "web/",
+    "root_directory": "web",
     "404_page": "404/index.html",
     "log_file": "server.log"
 }
